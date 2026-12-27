@@ -1,0 +1,3 @@
+interface:
+  display_name: "Easy Prompt"
+  short_description: "Создание и проверка промптов для ChatGPT и Codex"
